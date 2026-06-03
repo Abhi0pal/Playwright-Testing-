@@ -1,0 +1,59 @@
+{
+  "fullName": [
+    {
+      "fullName": "",
+      "email": "ashita@gmail.com",
+      "mobile": "8950112002",
+      "address1": "House 22",
+      "address2": "Sector 70",
+      "pincode": "410210",
+      "areaPincode": "410210",
+      "treeType": "Mango Tree",
+      "treeCount": "2",
+      "reason": "Branches blocking construction",
+      "treeLocation": "Near Garden Area",
+      "latitude": "19.0330",
+      "longitude": "73.0297",
+      "documentPath": "./tests/test-files/sample.pdf",
+      "declaration": true
+    },
+
+    {
+      "fullName": "123456",
+      "email": "ashita@gmail.com",
+      "mobile": "8950112002",
+      "address1": "House 22",
+      "address2": "Sector 70",
+      "pincode": "410210",
+      "areaPincode": "410210",
+      "treeType": "Mango Tree",
+      "treeCount": "2",
+      "reason": "Branches blocking construction",
+      "treeLocation": "Near Garden Area",
+      "latitude": "19.0330",
+      "longitude": "73.0297",
+      "documentPath": "./tests/test-files/sample.pdf",
+      "declaration": true
+    }
+  ],
+
+  "email": [
+    {
+      "fullName": "Ashita Sharma",
+      "email": "ashita",
+      "mobile": "8950112002",
+      "address1": "House 22",
+      "address2": "Sector 70",
+      "pincode": "410210",
+      "areaPincode": "410210",
+      "treeType": "Mango Tree",
+      "treeCount": "2",
+      "reason": "Branches blocking construction",
+      "treeLocation": "Near Garden Area",
+      "latitude": "19.0330",
+      "longitude": "73.0297",
+      "documentPath": "./tests/test-files/sample.pdf",
+      "declaration": true
+    }
+  ]
+}

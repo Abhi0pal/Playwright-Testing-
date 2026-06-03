@@ -1,0 +1,25 @@
+{
+  "fullName": "Ashita Sharma",
+  "email": "ashita@gmail.com",
+  "mobile": "9876543210",
+
+  "address1": "House 45 Sector 14",
+  "address2": "DLF Phase 2 Gurgaon",
+
+  "pincode": "122001",
+  "areaPincode": "122001",
+
+  "treeType": "Mango Tree",
+  "treeCount": "2",
+
+  "reason": "Tree branches affecting construction work",
+
+  "treeLocation": "Sector 14 Gurgaon",
+
+  "latitude": "28.4595",
+  "longitude": "77.0266",
+
+  "declaration": true,
+
+  "documentPath": "tests/test-files/sample.pdf"
+}

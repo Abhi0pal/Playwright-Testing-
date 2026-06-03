@@ -89,3 +89,10 @@ backend/migrations/
 todo.md
 scratch/
 apps/backend/prisma/manual-sql/20260308_add_service_name_in_hindi.sql
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
